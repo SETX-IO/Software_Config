@@ -1,0 +1,54 @@
+   材質34
+输入 ▸ 光程 ▸ 射线深度
+输入 ▸ 光线投射
+实用工具 ▸ 矢量 ▸ 矢量运算 ▸ 相加
+置换 ▸ 矢量置换
+实用工具 ▸ 矢量 ▸ 矢量变换
+矢量运算 ▸ 缩放
+   metarig
+limbs.rear_paw
+手臂_KF
+手臂_Tweak
+diamond
+  Armature
+  Armature.004
+  RIG-Armature
+  骨架
+矢量运算 ▸ 相乘
+limbs.arm
+Arm_Fk
+Arm_Tweak
+limbs.super_palm
+Hand_IK
+Hand_Tweak
+Root
+  mannequin_rigAction
+gear
+sphere
+shoulder
+   desk_lamp_arm_01_diff.png
+mannequin_rig
+F mannequin_rigAction.001
+F mannequin_rigAction
+F Run_animation
+cube_truncated
+cuboctahedron
+cube
+   wp1300_00_Body_NRMR.dds
+   Terrace
+
+混合 ▸ 颜色
+颜色渐变 ▸ 系数
+ 0 MI_uhwkafeo
+ 0 ===尾巴===.001
+ 0 ===cloth===.001
+   ===cloth===
+矢量变换 ▸ 矢量
+映射 ▸ 矢量
+运算 ▸ 相乘
+混合 ▸ A
+混合 ▸ 正片叠底(相乘)
+   脸其他.002
+   Material
+ 0 desk_lamp_arm_01
+F mannequin_rig_ui.py
